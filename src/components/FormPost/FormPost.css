@@ -1,0 +1,74 @@
+.form-post {
+  margin: 1.5rem;
+  border: 1px solid var(--cor-cinza1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 1rem;
+}
+.form-post-title {
+  font-size: 1.375rem;
+  color: var(--cor-preto);
+  margin: 0 0 1.5rem 0;
+}
+.input-title {
+  margin: 0 0 0.5rem 0;
+  padding: 0;
+  font-size: 1rem;
+  color: var(--cor-preto);
+}
+.form-post-input {
+  font-size: 0.875rem;
+  color: var(--cor-preto);
+  border: 1px solid var(--cor-cinza);
+  border-radius: 0.5rem;
+  height: 2rem;
+  background-color: transparent;
+  margin-bottom: 1.5rem;
+  width: 44rem;
+}
+.form-post-input::placeholder {
+  color: var(--cor-cinza2);
+  padding-left: 0.675rem;
+}
+.form-post-textarea {
+  font-size: 0.875rem;
+  color: var(--cor-preto);
+  border: 1px solid var(--cor-cinza);
+  border-radius: 0.5rem;
+  background-color: transparent;
+  resize: none;
+  width: 44rem;
+  height: 4.625rem;
+  margin-bottom: 1.5rem;
+}
+.form-post-textarea::placeholder {
+  color: var(--cor-cinza2);
+  font-family: "Roboto", sans-serif;
+  padding-left: 0.675rem;
+  padding-top: 0.4rem;
+}
+.form-post-button {
+  display: flex;
+  justify-content: flex-end;
+  width: 44rem;
+}
+.form-post-submit {
+  font-size: 1rem;
+  color: var(--cor-branco);
+  background-color: var(--cor-principal);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  width: 7.5rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.form-post-submit:disabled {
+  background-color: var(--cor-cinza);
+  cursor: not-allowed;
+}

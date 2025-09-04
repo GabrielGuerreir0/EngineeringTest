@@ -1,0 +1,80 @@
+/* Fundo escuro do modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-delete {
+  background: var(--cor-branco);
+  border-radius: 1rem;
+  width: 41.25rem;
+  height: 9.125rem;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-title {
+  margin: 1.5rem;
+  font-size: 1.375rem;
+  color: var(--cor-preto);
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  margin-right: 1.5rem;
+}
+
+.cancel-button,
+.delete-button {
+  width: 7.5rem;
+  height: 2rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cancel-button {
+  border: 1px solid var(--cor-cinza1);
+  background: var(--cor-branco);
+  color: var(--cor-preto);
+}
+
+.cancel-button:hover {
+  background: #d6d6d6;
+}
+
+.delete-button {
+  background: var(--cor-vermelho);
+  color: var(--cor-branco);
+}
+
+.delete-button:hover {
+  background: #c0392b;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
